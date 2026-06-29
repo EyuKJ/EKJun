@@ -7,20 +7,8 @@
 
 ## App Architecture
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                      app/_layout.tsx                        │
-│                     (Root Entry Point)                      │
-└─────────────────────────┬───────────────────────────────────┘
-                          │
-┌─────────────────────────▼───────────────────────────────────┐
-│               app/(tabs)/_layout.tsx                        │
-│              Tab Navigator  ·  5 Tabs  ·  Ionicons          │
-└──┬───────────┬──────────┬────────────┬───────────────────┬──┘
-   │           │          │            │                   │
-   ▼           ▼          ▼            ▼                   ▼
-👤 Profile  ⚙️ Tech   💹 Finance  🤖 MiniEyu          ☰ Menu
-```
+![EKJun App Architecture](./assets/architecture.png)
+
 
 ---
 
